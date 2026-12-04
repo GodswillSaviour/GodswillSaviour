@@ -2,41 +2,55 @@
 
 ## AI/LLM Engineer | Backend Engineering
 
-I am an AI/LLM Engineer with a background in Mathematics and Statistics, focused on building intelligent applications and scalable backend systems.
+AI/LLM Engineer with a background in Mathematics and Statistics, focused on building intelligent applications, retrieval-augmented generation systems, AI agents and reliable backend systems.
 
-### Areas of Interest
+### Core Competencies
 
-- Large Language Models (LLMs)
+- Large Language Model Integration
 - Retrieval-Augmented Generation (RAG)
-- Agentic AI
-- Generative AI
-- Backend Engineering
+- Agentic AI and Tool Calling
+- Semantic Search and Vector Embeddings
+- LLM Evaluation and Prompt Engineering
+- Backend Engineering and Database Design
 
 ### Technical Stack
 
-**Languages:** Python, Go, TypeScript, SQL
+**Programming Languages:** Python, Go, TypeScript, SQL
 
 **AI & LLM Engineering:** LangChain, OpenAI SDK, Hugging Face, Ollama
 
-**Backend:** FastAPI, REST APIs, Pydantic, SQLModel, SQLAlchemy, Alembic
+**Backend:** FastAPI, REST APIs, Pydantic, SQLModel, SQLAlchemy, Alembic, Psycopg
 
-**Databases:** PostgreSQL, SQLite
+**Databases:** PostgreSQL, SQLite, ChromaDB
 
-**Tools:** Git, GitHub, Linux, uv
+**Interfaces:** Gradio, Streamlit
+
+**Testing:** Pytest, Unit Testing, LLM Evaluation
+
+**Tools:** Git, GitHub, Linux, VS Code, uv, Jupyter Notebook
 
 ### Featured Projects
 
-- **AI-Powered Brochure Generator** — Automated website analysis and brochure generation using LLMs.
-- **AI-Powered Website Summarizer** — Website content extraction and intelligent summarization.
-- **Rhea Intelligence Chatbot** — Speech-to-Text and Text-to-Speech integration.
-- **Rhea Intelligence AI Sales Representative** — PostgreSQL integration, database modelling, authentication and multi-tenant data isolation.
+- **[NovaTech Support Agent](https://github.com/GodswillSaviour/novatech-support-agent)** — Agentic customer support application with function calling, refund policy enforcement, tool orchestration and persistent ticket management.
 
-### Currently Learning
+- **[NovaTech RAG Assistant](https://github.com/GodswillSaviour/rag-assistant)** — Conversational RAG application with semantic retrieval, vector embeddings, query rewriting, automated evaluation and latency benchmarking.
 
-- Advanced LLM Engineering
-- Retrieval-Augmented Generation
-- AI Agents and Agentic Workflows
-- Model Fine-tuning
+- **Rhea Intelligence – AI Sales Representative** — Backend contributions involving PostgreSQL integration, database modelling, authentication, schema migrations and multi-tenant data isolation.
+
+- **[AI-Powered Brochure Generator](https://github.com/GodswillSaviour/Brochure_generator)** — Multi-stage LLM pipeline for automated website analysis and business brochure generation.
+
+- **[AI-Powered Website Summarizer](https://github.com/GodswillSaviour/Website_summarizer)** — Website content extraction, text preprocessing and LLM-powered summarization.
+
+### Currently Exploring
+
+- Advanced RAG Techniques
+- LLM Fine-tuning
+- Multi-Agent Systems
+- Model Optimization
+
+### Education
+
+B.Sc. Mathematics and Statistics — University of Port Harcourt
 
 ### Connect With Me
 
